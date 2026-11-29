@@ -239,7 +239,21 @@ export default function Home() {
             <p className="text-sm text-white/70 text-center leading-relaxed">
               チケットぴあ／イープラスにて1月下旬一般発売予定
               <br />
-              （クラウドファンディングサイトFor Goodで先行あり）
+              （クラウドファンディングサイト
+              {siteConfig.crowdfundingUrl ? (
+                <a
+                  href={siteConfig.crowdfundingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-white transition-colors"
+                >
+                  For Good
+                  <span className="sr-only">（新しいタブで開きます）</span>
+                </a>
+              ) : (
+                "For Good"
+              )}
+              で先行あり）
             </p>
           </div>
         </section>

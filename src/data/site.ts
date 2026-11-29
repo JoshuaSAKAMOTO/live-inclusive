@@ -7,7 +7,7 @@ export const siteConfig: SiteConfig = {
   statement: "音楽は、最初からずっと、インクルーシブだ",
   heroImage: "/images/hero.jpg",
   // 2027公演のクラウドファンディング（For Good）。設定するとトップに支援ボタンが表示される
-  crowdfundingUrl: undefined,
+  crowdfundingUrl: "https://for-good.net/project/1004477",
   contactPhone: "050-3578-2929",
   contactEmail: "support@zushiliveinclusive.com",
   socialLinks: [
