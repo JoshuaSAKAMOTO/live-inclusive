@@ -119,6 +119,7 @@ export const performers: Performer[] = [
       "声優として幅広く活躍。アニメ、洋画吹替、ドラマ、舞台など多彩な分野で第一線を走り続け、「七色の声を持つ男」と称される。主な出演作に『新世紀エヴァンゲリオン』加持リョウジ役、『それいけ！アンパンマン』チーズ役、「ルパン三世」シリーズ（銭形警部役）、『アラジン』ジーニー役など。洋画吹替えでは、エディ・マーフィーやジム・キャリー、ウィル・スミス、クリス・プラットなどを担当。俳優としても、NHK大河ドラマ「鎌倉殿の13人」やNHK連続テレビ小説「あんぱん」に出演するなど、豊かな表現力と圧倒的な演技力で世代を超えて支持されている。",
     thumbnail: "/images/performers/koichiyamadera.jpg",
     thumbnailPosition: "top",
+    thumbnailSuffix: "スペシャルゲスト",
     photo: "/images/performers/koichiyamadera.jpg",
     sns: [
       { type: "website", url: "https://across-ent.com/voice_actor/detail.html?id=101" },
