@@ -47,13 +47,32 @@ export default function Home() {
           </div>
 
           {/* Event Info */}
-          <div className="absolute bottom-24 left-1/2 -translate-x-1/2 z-10 text-center px-6">
+          <div className="absolute bottom-24 left-1/2 -translate-x-1/2 z-10 w-full text-center px-6">
             {/* 次回公演の告知。event.ts は前回公演のチケット・会場ページで参照中のため、ここは直書き */}
             <p className="text-lg md:text-xl text-white/70">
               <span className="block md:inline">2027年3月21日(日)</span>
               <span className="hidden md:inline">　</span>
               <span className="block md:inline">逗子文化プラザホール開催決定！</span>
             </p>
+            <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <Link
+                href="/performers"
+                className="inline-block px-6 py-3 border border-white/60 text-white text-sm tracking-wider hover:bg-white/10 transition-colors"
+              >
+                出演者決定！
+              </Link>
+              {siteConfig.crowdfundingUrl && (
+                <a
+                  href={siteConfig.crowdfundingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block px-6 py-3 bg-white text-black font-medium text-sm tracking-wider hover:bg-white/90 transition-colors"
+                >
+                  クラウドファンディングで支援する
+                  <span className="sr-only">（新しいタブで開きます）</span>
+                </a>
+              )}
+            </div>
           </div>
 
           {/* Scroll Indicator */}
@@ -197,28 +216,31 @@ export default function Home() {
         {/* Ticket Section */}
         <section className="py-24 md:py-32 px-6 bg-white/5">
           <div className="max-w-md mx-auto">
-            <h2 className="text-2xl md:text-3xl font-medium text-center mb-12 flex items-center justify-center gap-3">
+            <h2 className="text-2xl md:text-3xl font-medium text-center mb-12">
               TICKETS
-              <span className="text-xs px-3 py-1 bg-red-500/20 text-red-400 border border-red-500/30">満員御礼</span>
             </h2>
+            {/* 2027公演の料金。tickets ページ（event.ts）は開場・開演時刻の確定後に切り替える */}
             <ul className="space-y-3 mb-8">
-              <li className="flex items-baseline justify-between border-b border-white/10 pb-3">
-                <span className="text-white/80">一般</span>
-                <span className="text-lg">¥5,000</span>
-              </li>
-              <li className="flex items-baseline justify-between border-b border-white/10 pb-3">
-                <span className="text-white/80">中高生</span>
-                <span className="text-lg">¥3,500</span>
-              </li>
-              <li className="flex items-baseline justify-between border-b border-white/10 pb-3">
-                <span className="text-white/80">障がい者手帳保持者および付添1名</span>
-                <span className="text-lg">¥3,000</span>
-              </li>
-              <li className="flex items-baseline justify-between border-b border-white/10 pb-3">
-                <span className="text-white/80">小学生</span>
-                <span className="text-lg">¥2,500</span>
-              </li>
+              {[
+                { label: "一般", price: 5500 },
+                { label: "中高生", price: 3500 },
+                { label: "障がい者手帳保持者および介助者", price: 3500 },
+                { label: "小学生", price: 3000 },
+              ].map((ticket) => (
+                <li
+                  key={ticket.label}
+                  className="flex items-baseline justify-between gap-4 border-b border-white/10 pb-3"
+                >
+                  <span className="text-white/80">{ticket.label}</span>
+                  <span className="text-lg">¥{ticket.price.toLocaleString()}</span>
+                </li>
+              ))}
             </ul>
+            <p className="text-sm text-white/70 text-center leading-relaxed">
+              チケットぴあ／イープラスにて1月下旬一般発売予定
+              <br />
+              （クラウドファンディングサイトFor Goodで先行あり）
+            </p>
           </div>
         </section>
 
@@ -238,7 +260,7 @@ export default function Home() {
 
             {/* Crowdfunding Results */}
             <div className="mb-16 p-8 bg-white/5 rounded-lg">
-              <h3 className="text-lg font-medium mb-4">本年実施のクラウドファンディング実績</h3>
+              <h3 className="text-lg font-medium mb-4">2026年公演のクラウドファンディング実績</h3>
               <div className="flex flex-col sm:flex-row justify-center gap-8 text-white/80">
                 <p>ご支援総額　<span className="text-2xl font-medium text-white">946,500</span>円</p>
                 <p>ご支援者数　<span className="text-2xl font-medium text-white">114</span>名（法人含む）</p>

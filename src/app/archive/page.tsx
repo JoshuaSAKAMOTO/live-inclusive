@@ -17,6 +17,12 @@ interface ArchiveItem {
 
 const archives: ArchiveItem[] = [
   {
+    year: 2026,
+    title: "逗子ライブインクルーシブ 2026",
+    description:
+      "出演（あいうえお順）\n麻生かほ里・伊東えり・小此木麻里・田川ヒロアキ・宅間善之・デビッド・マシューズ・戸田恵子（スペシャルゲスト）・難聴うさぎ・ヒダノ修一・三浦剛・わたなべちひろ",
+  },
+  {
     year: 2025,
     title: "逗子ライブインクルーシブ 2025",
     description:
