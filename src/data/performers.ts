@@ -9,9 +9,9 @@ export const performers: Performer[] = [
     role: "ボーカル",
     profile:
       "LIVE INCLUSIVEのコンセプトに賛同し、初回から続けて出演する、いまやこのコンサートの代名詞的存在。卓越した歌唱力には定評があり、「レ・ミゼラブル」や「サウンド・オブ・ミュージック」などのミュージカルや、ディズニーアニメ「アラジン」のジャスミン役など、俳優・声優として幅広く活躍。また、アニメやゲームの主題歌も多数担当している。",
-    thumbnail: "/images/performers/kaoriasoh.png",
+    thumbnail: "/images/performers/kaoriasoh.jpg",
     thumbnailPosition: "top",
-    photo: "/images/performers/kaoriasoh.png",
+    photo: "/images/performers/kaoriasoh.jpg",
     sns: [
       { type: "website", url: "https://www.amuse.co.jp/artist/A0092/index.html" },
       { type: "instagram", url: "https://www.instagram.com/kaoriasoh_official/" },
@@ -99,8 +99,9 @@ export const performers: Performer[] = [
     role: "手話パフォーマンス",
     profile:
       "生まれつき耳が聞こえず、1歳から補聴器を使用。読唇術や手話も身につけた。SNSで日常を発信し、多くの共感を集めている。情報アクセシビリティや共生社会の実現を目指して、企業・自治体との協働や講演活動にも取り組む。著書に『音のない世界でコミュ力を磨く』（KADOKAWA）。本公演では、音楽を「目で感じる」手話パフォーマンスで、聞こえる人と聞こえない人が同じステージを分かち合う瞬間を届ける。",
-    thumbnail: "/images/performers/nanchousagi.png",
-    photo: "/images/performers/nanchousagi.png",
+    thumbnail: "/images/performers/nanchousagi.jpg",
+    thumbnailPosition: "top",
+    photo: "/images/performers/nanchousagi.jpg",
     sns: [
       { type: "website", url: "https://www.u-8.tokyo/talent/usagi-nancyo/" },
       { type: "youtube", url: "https://www.youtube.com/channel/UCcChCSqbhRgB0GA8fcd3dFQ" },
@@ -130,8 +131,8 @@ export const performers: Performer[] = [
     role: "ピアノ・ボーカル",
     profile:
       "2004年生まれ。2013年「ヘレンケラー記念音楽コンクール」ピアノ低学年の部1位を受賞。2016年国際フォーラムでジョンレノンのImagineを弾き語りした事がきっかけで音楽活動が始まる。2017年ニューヨークのアポロシアターアマチュアナイトに出場。2018年NHKドキュメンタリー番組『イマジンそこに「境界」はない』が放送される。14歳、渋谷eggmanにてワンマンライブ。2021年東京2020パラリンピック閉会式に出演。本公演には2025から参加し、毎回圧巻のパフォーマンスを演じている。",
-    thumbnail: "/images/performers/chihirowatanabe.png",
-    photo: "/images/performers/chihirowatanabe.png",
+    thumbnail: "/images/performers/chihirowatanabe.jpg",
+    photo: "/images/performers/chihirowatanabe.jpg",
     sns: [
       { type: "website", url: "https://chihirowofficial.wixsite.com/allsmiles" },
       { type: "youtube", url: "https://www.youtube.com/channel/UCdaZGZnt4TX_7OpPBR4WLJg" },
