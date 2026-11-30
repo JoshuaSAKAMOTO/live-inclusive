@@ -1,7 +1,5 @@
 import { Header, Footer } from "@/components/layout";
-import { Supporters2026 } from "@/components/sections/supporters-2026";
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
   title: "過去公演",
@@ -15,7 +13,6 @@ interface ArchiveItem {
   thumbnail?: string;
   videoUrl?: string;
   articleUrl?: string;
-  supporters?: ReactNode;
 }
 
 const archives: ArchiveItem[] = [
@@ -24,14 +21,15 @@ const archives: ArchiveItem[] = [
     title: "逗子ライブインクルーシブ 2026",
     description:
       "出演（あいうえお順）\n麻生かほ里・伊東えり・小此木麻里・田川ヒロアキ・宅間善之・デビッド・マシューズ・戸田恵子（スペシャルゲスト）・難聴うさぎ・ヒダノ修一・三浦剛・わたなべちひろ",
-    supporters: <Supporters2026 />,
+    thumbnail: "/images/2026.jpg",
+    articleUrl: "https://www.bunka-plazahall.com/about/25359/",
   },
   {
     year: 2025,
     title: "逗子ライブインクルーシブ 2025",
     description:
       "出演（あいうえお順）\n麻生かほ里・石井一孝・小松亮太・式町水晶・松本晋・三浦剛・山下純一・わたなべちひろ",
-    thumbnail: "/images/hero.jpg",
+    thumbnail: "/images/2025.jpg",
     articleUrl: "https://shonanjin.com/news/live-inclusive-2025/",
   },
   {
@@ -63,82 +61,74 @@ export default function ArchivePage() {
           {archives.length > 0 ? (
             <div className="space-y-16">
               {archives.map((archive) => (
-                <article key={archive.year}>
-                  <div className="grid md:grid-cols-2 gap-8 items-start">
-                    {/* Thumbnail */}
-                    <div className="aspect-video bg-white/5 relative overflow-hidden">
-                      {archive.thumbnail ? (
-                        <div
-                          className="absolute inset-0 bg-cover bg-center"
-                          style={{ backgroundImage: `url(${archive.thumbnail})` }}
-                        />
-                      ) : (
-                        <div className="absolute inset-0 flex items-center justify-center text-white/20">
-                          <svg
-                            className="w-16 h-16"
-                            fill="none"
-                            stroke="currentColor"
-                            viewBox="0 0 24 24"
-                          >
-                            <path
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                              strokeWidth={2}
-                              d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
-                            />
-                          </svg>
-                        </div>
-                      )}
-
-                      {archive.videoUrl && (
-                        <a
-                          href={archive.videoUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 hover:opacity-100 transition-opacity"
-                          aria-label="動画を再生"
+                <article
+                  key={archive.year}
+                  className="grid md:grid-cols-2 gap-8 items-start"
+                >
+                  {/* Thumbnail */}
+                  <div className="aspect-video bg-white/5 relative overflow-hidden">
+                    {archive.thumbnail ? (
+                      <div
+                        className="absolute inset-0 bg-cover bg-center"
+                        style={{ backgroundImage: `url(${archive.thumbnail})` }}
+                      />
+                    ) : (
+                      <div className="absolute inset-0 flex items-center justify-center text-white/20">
+                        <svg
+                          className="w-16 h-16"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
                         >
-                          <svg
-                            className="w-16 h-16 text-white"
-                            fill="currentColor"
-                            viewBox="0 0 24 24"
-                          >
-                            <path d="M8 5v14l11-7z" />
-                          </svg>
-                        </a>
-                      )}
-                    </div>
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={2}
+                            d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
+                          />
+                        </svg>
+                      </div>
+                    )}
 
-                    {/* Info */}
-                    <div>
-                      <p className="text-primary text-sm mb-2">{archive.year}</p>
-                      <h2 className="text-2xl font-medium mb-4">
-                        {archive.title}
-                      </h2>
-                      <p className="text-white/70 leading-relaxed mb-4 whitespace-pre-line">
-                        {archive.description}
-                      </p>
-                      {archive.articleUrl && (
-                        <a
-                          href={archive.articleUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-block text-sm text-white/60 hover:text-white transition-colors underline underline-offset-4"
+                    {archive.videoUrl && (
+                      <a
+                        href={archive.videoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 hover:opacity-100 transition-opacity"
+                        aria-label="動画を再生"
+                      >
+                        <svg
+                          className="w-16 h-16 text-white"
+                          fill="currentColor"
+                          viewBox="0 0 24 24"
                         >
-                          記事を読む →
-                        </a>
-                      )}
-                    </div>
+                          <path d="M8 5v14l11-7z" />
+                        </svg>
+                      </a>
+                    )}
                   </div>
 
-                  {archive.supporters && (
-                    <section className="mt-12" aria-label={`${archive.year}年公演のサポーター`}>
-                      <h3 className="text-lg font-medium tracking-wider text-center mb-8">
-                        SUPPORTERS
-                      </h3>
-                      {archive.supporters}
-                    </section>
-                  )}
+                  {/* Info */}
+                  <div>
+                    <p className="text-primary text-sm mb-2">{archive.year}</p>
+                    <h2 className="text-2xl font-medium mb-4">
+                      {archive.title}
+                    </h2>
+                    <p className="text-white/70 leading-relaxed mb-4 whitespace-pre-line">
+                      {archive.description}
+                    </p>
+                    {archive.articleUrl && (
+                      <a
+                        href={archive.articleUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block text-sm text-white/60 hover:text-white transition-colors underline underline-offset-4"
+                      >
+                        記事を読む →
+                      </a>
+                    )}
+                  </div>
                 </article>
               ))}
             </div>
