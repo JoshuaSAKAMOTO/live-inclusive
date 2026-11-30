@@ -47,13 +47,32 @@ export default function Home() {
           </div>
 
           {/* Event Info */}
-          <div className="absolute bottom-24 left-1/2 -translate-x-1/2 z-10 text-center px-6">
+          <div className="absolute bottom-24 left-1/2 -translate-x-1/2 z-10 w-full text-center px-6">
             {/* 次回公演の告知。event.ts は前回公演のチケット・会場ページで参照中のため、ここは直書き */}
             <p className="text-lg md:text-xl text-white/70">
               <span className="block md:inline">2027年3月21日(日)</span>
               <span className="hidden md:inline">　</span>
               <span className="block md:inline">逗子文化プラザホール開催決定！</span>
             </p>
+            <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <Link
+                href="/performers"
+                className="inline-block px-6 py-3 border border-white/60 text-white text-sm tracking-wider hover:bg-white/10 transition-colors"
+              >
+                出演者決定！
+              </Link>
+              {siteConfig.crowdfundingUrl && (
+                <a
+                  href={siteConfig.crowdfundingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block px-6 py-3 bg-white text-black font-medium text-sm tracking-wider hover:bg-white/90 transition-colors"
+                >
+                  クラウドファンディングで支援する
+                  <span className="sr-only">（新しいタブで開きます）</span>
+                </a>
+              )}
+            </div>
           </div>
 
           {/* Scroll Indicator */}
@@ -197,140 +216,50 @@ export default function Home() {
         {/* Ticket Section */}
         <section className="py-24 md:py-32 px-6 bg-white/5">
           <div className="max-w-md mx-auto">
-            <h2 className="text-2xl md:text-3xl font-medium text-center mb-12 flex items-center justify-center gap-3">
+            <h2 className="text-2xl md:text-3xl font-medium text-center mb-12">
               TICKETS
-              <span className="text-xs px-3 py-1 bg-red-500/20 text-red-400 border border-red-500/30">満員御礼</span>
             </h2>
+            {/* 2027公演の料金。tickets ページ（event.ts）は開場・開演時刻の確定後に切り替える */}
             <ul className="space-y-3 mb-8">
-              <li className="flex items-baseline justify-between border-b border-white/10 pb-3">
-                <span className="text-white/80">一般</span>
-                <span className="text-lg">¥5,000</span>
-              </li>
-              <li className="flex items-baseline justify-between border-b border-white/10 pb-3">
-                <span className="text-white/80">中高生</span>
-                <span className="text-lg">¥3,500</span>
-              </li>
-              <li className="flex items-baseline justify-between border-b border-white/10 pb-3">
-                <span className="text-white/80">障がい者手帳保持者および付添1名</span>
-                <span className="text-lg">¥3,000</span>
-              </li>
-              <li className="flex items-baseline justify-between border-b border-white/10 pb-3">
-                <span className="text-white/80">小学生</span>
-                <span className="text-lg">¥2,500</span>
-              </li>
+              {[
+                { label: "一般", price: 5500 },
+                { label: "中高生", price: 3500 },
+                { label: "障がい者手帳保持者および介助者", price: 3500 },
+                { label: "小学生", price: 3000 },
+              ].map((ticket) => (
+                <li
+                  key={ticket.label}
+                  className="flex items-baseline justify-between gap-4 border-b border-white/10 pb-3"
+                >
+                  <span className="text-white/80">{ticket.label}</span>
+                  <span className="text-lg">¥{ticket.price.toLocaleString()}</span>
+                </li>
+              ))}
             </ul>
+            <p className="text-sm text-white/70 text-center leading-relaxed">
+              チケットぴあ／イープラスにて1月下旬一般発売予定
+              <br />
+              （クラウドファンディングサイト
+              {siteConfig.crowdfundingUrl ? (
+                <a
+                  href={siteConfig.crowdfundingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-white transition-colors"
+                >
+                  For Good
+                  <span className="sr-only">（新しいタブで開きます）</span>
+                </a>
+              ) : (
+                "For Good"
+              )}
+              で先行あり）
+            </p>
           </div>
         </section>
 
         {/* News Section */}
         <NewsSection />
-
-        {/* Supporters Section */}
-        <section className="py-24 md:py-32 px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-2xl md:text-3xl font-medium mb-12">
-              SUPPORTERS
-            </h2>
-
-            <p className="text-white/80 mb-12">
-              逗子ライブインクルーシブは、主旨にご賛同いただいた多くの方々や企業によって支えられています。
-            </p>
-
-            {/* Crowdfunding Results */}
-            <div className="mb-16 p-8 bg-white/5 rounded-lg">
-              <h3 className="text-lg font-medium mb-4">本年実施のクラウドファンディング実績</h3>
-              <div className="flex flex-col sm:flex-row justify-center gap-8 text-white/80">
-                <p>ご支援総額　<span className="text-2xl font-medium text-white">946,500</span>円</p>
-                <p>ご支援者数　<span className="text-2xl font-medium text-white">114</span>名（法人含む）</p>
-              </div>
-            </div>
-
-            {/* Sponsors Container */}
-            <div className="bg-white rounded-lg p-8 md:p-12">
-              <h3 className="text-2xl font-medium text-black mb-8">ご支援を頂戴した企業・団体</h3>
-
-              {/* Tier 1 - Largest */}
-              <div className="mb-12">
-                <a href="https://niibori.ac.jp/snm/" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
-                  <Image
-                    src="/images/cloudfounding/shonami.png"
-                    alt="湘南ミュージックハイスクール"
-                    width={400}
-                    height={100}
-                    className="h-24 w-auto mx-auto object-contain"
-                  />
-                </a>
-              </div>
-
-              {/* Tier 2 - Medium */}
-              <div className="mb-12 flex flex-wrap justify-center items-center gap-8">
-                <a href="https://socialartlab.org/" target="_blank" rel="noopener noreferrer" className="shrink-0 hover:opacity-80 transition-opacity">
-                  <Image
-                    src="/images/cloudfounding/sal.jpeg"
-                    alt="Social Art Lab"
-                    width={200}
-                    height={80}
-                    className="h-16 w-auto object-contain"
-                  />
-                </a>
-                <a href="https://www.colowide.co.jp/" target="_blank" rel="noopener noreferrer" className="shrink-0 hover:opacity-80 transition-opacity">
-                  <Image
-                    src="/images/cloudfounding/colowide.jpeg"
-                    alt="コロワイド"
-                    width={200}
-                    height={80}
-                    className="h-8 md:h-12 w-auto object-contain"
-                  />
-                </a>
-                <span className="text-xl font-bold text-black/80">共立興産株式会社</span>
-              </div>
-
-              {/* Tier 3 - Smallest */}
-              <div className="space-y-6">
-                <div className="flex flex-wrap justify-center items-center gap-8">
-                  <a href="https://kikuchi-taxi.co.jp/" target="_blank" rel="noopener noreferrer" className="shrink-0 hover:opacity-80 transition-opacity">
-                    <Image
-                      src="/images/cloudfounding/kikuchi.png"
-                      alt="菊池"
-                      width={100}
-                      height={50}
-                      className="h-20 md:h-16 w-auto object-contain"
-                    />
-                  </a>
-                  <a href="https://www.sekisuihouse.co.jp/" target="_blank" rel="noopener noreferrer" className="shrink-0 hover:opacity-80 transition-opacity">
-                    <Image
-                      src="/images/cloudfounding/sekisui.jpeg"
-                      alt="積水ハウス"
-                      width={100}
-                      height={50}
-                      className="h-20 md:h-16 w-auto object-contain"
-                    />
-                  </a>
-                  <a href="https://mc.medi-style.jp/" target="_blank" rel="noopener noreferrer" className="shrink-0 hover:opacity-80 transition-opacity">
-                    <Image
-                      src="/images/cloudfounding/medi-style.png"
-                      alt="医療法人メディスタイル"
-                      width={100}
-                      height={50}
-                      className="h-20 md:h-16 w-auto object-contain"
-                    />
-                  </a>
-                </div>
-                <div className="flex flex-wrap justify-center items-center gap-6">
-                  <a href="https://www.ikegami-clin.com/" target="_blank" rel="noopener noreferrer" className="text-base font-bold text-black/70 hover:text-black transition-colors">いけがみ眼科整形外科</a>
-                  <span className="text-base font-bold text-black/70">D&S</span>
-                  <Image
-                    src="/images/cloudfounding/sakuma.jpeg"
-                    alt="さくま公認会計士税理士事務所"
-                    width={100}
-                    height={50}
-                    className="h-20 md:h-16 w-auto object-contain"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
 
         {/* Location Section */}
         <section className="py-24 md:py-32 px-6">

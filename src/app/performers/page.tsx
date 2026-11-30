@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Header, Footer } from "@/components/layout";
-import { performers } from "@/data/performers";
+import { performers, bandMembers, mc } from "@/data/performers";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -76,6 +76,28 @@ export default function PerformersPage() {
               </p>
             </div>
           )}
+
+          {/* Band & MC */}
+          <div className="mt-24 grid sm:grid-cols-2 gap-12 max-w-3xl mx-auto">
+            <section>
+              <h2 className="text-xl font-medium tracking-wider mb-6">BAND</h2>
+              <dl className="space-y-3">
+                {bandMembers.map((member) => (
+                  <div
+                    key={member.name}
+                    className="flex justify-between gap-4 border-b border-white/10 pb-3"
+                  >
+                    <dt className="font-medium">{member.name}</dt>
+                    <dd className="text-sm text-white/60 text-right">{member.part}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+            <section>
+              <h2 className="text-xl font-medium tracking-wider mb-6">MC</h2>
+              <p className="font-medium border-b border-white/10 pb-3">{mc}</p>
+            </section>
+          </div>
         </div>
       </main>
 

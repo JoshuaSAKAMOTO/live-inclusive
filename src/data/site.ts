@@ -6,7 +6,8 @@ export const siteConfig: SiteConfig = {
     "障がい者アーティストとトップアーティストが共演するインクルーシブなコンサート",
   statement: "音楽は、最初からずっと、インクルーシブだ",
   heroImage: "/images/hero.jpg",
-  crowdfundingUrl: "https://camp-fire.jp/projects/895664/view",
+  // 2027公演のクラウドファンディング（For Good）。設定するとトップに支援ボタンが表示される
+  crowdfundingUrl: "https://for-good.net/project/1004477",
   contactPhone: "050-3578-2929",
   contactEmail: "support@zushiliveinclusive.com",
   socialLinks: [

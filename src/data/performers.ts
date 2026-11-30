@@ -1,5 +1,6 @@
 import { Performer } from "@/types";
 
+// 逗子ライブインクルーシブ2027 出演者（あいうえお順）。出典: 2026-11-30 プレスリリース
 export const performers: Performer[] = [
   {
     id: "asoh-kahori",
@@ -7,10 +8,10 @@ export const performers: Performer[] = [
     nameKana: "あそう かほり",
     role: "ボーカル",
     profile:
-      "LIVE INCLUSIVEのコンセプトに賛同し、初回から続けて出演する、いまやこのコンサートの代名詞的存在。「レ・ミゼラブル」や「サウンド・オブ・ミュージック」などのミュージカルや、ディズニーアニメ「アラジン」のジャスミン役など、俳優・声優として幅広く活躍。",
-    thumbnail: "/images/performers/kaoriasoh.png",
+      "LIVE INCLUSIVEのコンセプトに賛同し、初回から続けて出演する、いまやこのコンサートの代名詞的存在。卓越した歌唱力には定評があり、「レ・ミゼラブル」や「サウンド・オブ・ミュージック」などのミュージカルや、ディズニーアニメ「アラジン」のジャスミン役など、俳優・声優として幅広く活躍。また、アニメやゲームの主題歌も多数担当している。",
+    thumbnail: "/images/performers/kaoriasoh.jpg",
     thumbnailPosition: "top",
-    photo: "/images/performers/kaoriasoh.png",
+    photo: "/images/performers/kaoriasoh.jpg",
     sns: [
       { type: "website", url: "https://www.amuse.co.jp/artist/A0092/index.html" },
       { type: "instagram", url: "https://www.instagram.com/kaoriasoh_official/" },
@@ -18,96 +19,78 @@ export const performers: Performer[] = [
     ],
   },
   {
-    id: "ito-eri",
-    name: "伊東えり",
-    nameKana: "いとう えり",
+    id: "ishizuka-takamitsu",
+    name: "石塚隆充",
+    nameKana: "いしづか たかみつ",
     role: "ボーカル",
     profile:
-      "劇団四季即戦力オーディション合格以来、数々のミュージカルにメインキャストとして出演。「ルルドの奇跡」主演で東京芸術劇場ミュージカル月間優秀賞を受賞。ディズニー映画「美女と野獣」ベル役 他吹き替え作品多数。アニメ、CMソングなど録音曲も1000曲を数える。",
-    thumbnail: "/images/performers/eriito.png",
-    photo: "/images/performers/eriito.png",
-    sns: [
-      { type: "website", url: "https://www.office-a2.jp/artist/eri.html" },
-      { type: "x", url: "https://x.com/Jibahba" },
-    ],
-  },
-  {
-    id: "konogi-mario",
-    name: "小此木麻里",
-    nameKana: "おこのぎ まり",
-    role: "ボーカル",
-    profile:
-      "6歳で子役デビューし、「渡る世間は鬼ばかり」「レ・ミゼラブル」など舞台やコンサートで幅広く活躍。中でも歌唱力には特に定評があり、ディズニーアニメ「塔の上のラプンツェル」では主人公ラプンツェルの歌唱を担当。",
-    thumbnail: "/images/performers/mariokonogi.png",
+      "名実ともに日本を代表するフラメンコ歌手。'98スペインへ留学、カンテを学びながら、現地のタブラオやメディアに出演。2006年に帰国後からはジャズやラテンの音楽家との共演、後進の指導を開始。11-12年にはスペイン単独ライブツアーを開催、「日出ずる国のカンタオール」と称賛を浴びる。フラメンコ界にとどまることなく、クラシック、ジャズ、ラテン、タンゴ等、他ジャンルの一流音楽家との共演や、舞台の音楽監修、作編曲、各種テレビ出演にも及ぶ。",
+    thumbnail: "/images/performers/takamitsuishizuka.jpg",
     thumbnailPosition: "top",
-    photo: "/images/performers/mariokonogi.png",
+    photo: "/images/performers/takamitsuishizuka.jpg",
     sns: [
-      { type: "instagram", url: "https://www.instagram.com/mariokonogi/" },
-      { type: "x", url: "https://x.com/mariokonogi" },
-      { type: "youtube", url: "https://www.youtube.com/channel/UCBlVL4Dtll732dOeaIRsTLg" },
+      { type: "website", url: "https://www.coreport.jp/artist/takamitsu_rpol-10002.html" },
     ],
   },
   {
-    id: "tagawa-hiroaki",
-    name: "田川ヒロアキ",
-    nameKana: "たがわ ひろあき",
+    id: "oki-jin",
+    name: "沖仁",
+    nameKana: "おき じん",
     role: "ギター",
     profile:
-      "パラリンピックの開会式でも話題をさらった、「ギターのネックを逆から持つ」ロックギタリスト。全盲で一般の奏法を見た経験がないため、ピアノのような独自の演奏スタイルを確立し、超高速プレイからメロディアスなフレーズを奏でる。大阪・関西万博メインステージ出演、学校講演等、多岐に渡って活動展開している。",
-    thumbnail: "/images/performers/hiroakitagawa.png",
-    photo: "/images/performers/hiroakitagawa.png",
-    sns: [
-      { type: "website", url: "https://fretpiano.com/" },
-      { type: "x", url: "https://x.com/Fretpiano" },
-      { type: "instagram", url: "https://www.instagram.com/hiroakitagawa_guitar/" },
-      { type: "facebook", url: "https://www.facebook.com/fretpianotagawa/" },
-    ],
+      "幼少期よりギターを学び、Okanagan College（カナダ）卒業後、スペインへ渡り、名手セラニートに師事。2006年メジャーデビュー。2010年、Concurso Internacional de Guitarra Flamenca “Niño Ricardo”国際部門で審査員満場一致の優勝を果たし、アジア人として初の快挙を成し遂げる。2026年、「II Concurso Internacional Cajasol de Composición para Flamenco Sinfónico」において、作曲・オーケストレーションを手がけた『Círculos［シルクロ］～円～』がMención Extraordinaria（特別顕賞）を受賞。演奏に加え、作曲にも活動の幅を広げている。",
+    thumbnail: "/images/performers/jinoki.jpg",
+    thumbnailPosition: "top",
+    photo: "/images/performers/jinoki.jpg",
+    sns: [{ type: "website", url: "https://jinoki.info/" }],
   },
   {
-    id: "takuma-yoshiyuki",
-    name: "宅間善之",
-    nameKana: "たくま よしゆき",
-    role: "ヴィブラフォン",
+    id: "keima-touma",
+    name: "ケーマトーマ",
+    nameKana: "けーまとーま",
+    role: "手話通訳・パフォーマンス",
     profile:
-      "幼少の頃よりマリンバ奏者である父の影響を受けてマレットを持つ。高校時代にジャズに興味を持ち、マリンバと並行してヴィブラフォンを始め、卒業後は世界屈指の名門バークリー音楽院に留学。帰国後はジャンルを問わないプレイスタイルでこの楽器の第一人者として活躍している。",
-    thumbnail: "/images/performers/yoshiyukitakuma.png",
-    photo: "/images/performers/yoshiyukitakuma.png",
-    sns: [
-      { type: "website", url: "https://www.takuma-music.com/" },
-      { type: "instagram", url: "https://www.instagram.com/takuma_vib/" },
-      { type: "youtube", url: "https://www.youtube.com/@takuma_vibraphone/videos" },
-      { type: "x", url: "https://x.com/takuma_vib" },
-      { type: "facebook", url: "https://www.facebook.com/yoshiyuki.t.takuma" },
-    ],
+      "元アイドルケーマと現役高校教諭トーマふたりの手話通訳ユニット。名付け親は落語家の林家正蔵氏。NHK「おかあさんといっしょ」やドラマへの出演、東京五輪やデフリンピック会場、ライブやイベント等、エンタメ界での手話通訳を主に担当し、北海道から沖縄、海外までも通訳活動の場を広げている。また、教えている高校の手話部も全国大会の常連校へと導き、2026年9月の全国大会「全国高校生手話パフォーマンス甲子園」では1位（優勝）を勝ち取った。LIVE INCLUSIVEへは第2回から手話通訳として参加し、今回この公演では初めて楽曲に合わせた手話パフォーマンスも担当する。",
+    thumbnail: "/images/performers/keimatouma.jpg",
+    thumbnailPosition: "top",
+    photo: "/images/performers/keimatouma.jpg",
+    sns: [{ type: "x", url: "https://x.com/KEIMATOUMA" }],
   },
   {
-    id: "david-matthews",
-    name: "デビッド・マシューズ",
-    nameKana: "でびっど・ましゅーず",
-    role: "ピアノ",
+    id: "sakagami-ryo",
+    name: "坂上領",
+    nameKana: "さかがみ りょう",
+    role: "フルート",
     profile:
-      "アメリカ・ケンタッキー州出身。ピアニスト、作・編曲家として多くの作品を手掛け、３度のグラミー賞受賞に輝く。日本では80年代に「マンハッタン・ジャズ・クインテット/オーケストラのリーダーとして活躍し、その後日本に移住し、現在は八戸を拠点に活躍。生まれつき右手に力が入らず、通常の右手パートを左手で奏でる。",
-    thumbnail: "/images/performers/david-matthews.jpg",
-    photo: "/images/performers/david-matthews.jpg",
-    sns: [
-      { type: "website", url: "https://www.kingrecords.co.jp/cs/artist/artist.aspx?artist=43740" },
-      { type: "instagram", url: "https://www.instagram.com/davidmatthewsjazz/" },
-      { type: "facebook", url: "https://www.facebook.com/davidmatthewsjazz/" },
-      { type: "x", url: "https://x.com/BeFM_OnAirGig" },
-    ],
+      "1978年6月9日生まれ。東京大学教育学部附属中・高、日本大学芸術学部音楽学科フルート科卒。様々なジャンルを「広く深く」追求。2001年、帆足彩(vn)と結成したラテン系脱力バンド【チャランガぽよぽよ】にてアルバム3枚をリリース。共演・録音参加アーティストに生田絵梨花、井上芳雄、香取慎吾、加山雄三、草彅剛、クミコ、菅原洋一、高嶋ちさ子、Chage、天童よしみ、NAOTO、松下奈緒など多数。映画『テルマエ・ロマエⅡ』『免許返納』、NHK『名曲アルバム』、ゲーム『レイトン教授』シリーズなどにも参加。雑誌「THE FLUTE」「THE SAX」での連載や教則本の出版も手がける。フルートを中心にウィンドシンセサイザー、リコーダー、オカリナなども駆使し、幅広い音楽活動を展開。",
+    thumbnail: "/images/performers/ryosakagami.jpg",
+    thumbnailPosition: "top",
+    photo: "/images/performers/ryosakagami.jpg",
+    sns: [{ type: "website", url: "https://www.ryosakagami.com/" }],
   },
   {
-    id: "toda-keiko",
-    name: "戸田恵子",
-    nameKana: "とだ けいこ",
+    id: "sekimoto-taiki",
+    name: "関本泰輝",
+    nameKana: "せきもと たいき",
     role: "ボーカル",
     profile:
-      "NHK名古屋放送児童劇団を経て、ドラマ「中学生群像」でデビュー。女優として三谷幸喜作品をはじめ数多くのテレビドラマ、映画で活躍。2018年「Sing a Song」で菊田一夫演劇賞受賞。声優としては、「それいけ！アンパンマン」のアンパンマン役、「キャッツ・アイ」瞳役、そして多くの洋画吹替を務める。最近ではNHK連続テレビ小説「あんぱん」に出演。",
-    thumbnail: "/images/performers/keikotoda.png",
+      "生まれつき脳性麻痺という体や声帯を思うように使うことができないハンディキャップを持ちながらも、独自の歌唱法で聞く人の心に癒しを届けてくれる奇跡の車いすシンガー。14才から活動を開始し、関西のライブハウスを中心に精力的にライブ活動を行う。2022年には、母親への感謝の気持ちを込めた名曲「Myself」を制作。後にこの楽曲がきっかけとなり、2023年12月にテイチクエンタテインメントよりメジャーデビュー。素直な目線で歌った等身大の楽曲と、唯一無二の歌声で年代問わず幅広い層から支持されている。",
+    thumbnail: "/images/performers/taikisekimoto.jpg",
     thumbnailPosition: "top",
-    thumbnailSuffix: "スペシャルゲスト",
-    photo: "/images/performers/keikotoda.png",
-    sns: [{ type: "website", url: "https://ameblo.jp/toda-keiko/" }],
+    photo: "/images/performers/taikisekimoto.jpg",
+    sns: [{ type: "website", url: "https://sekimototaiki.net/" }],
+  },
+  {
+    id: "tomita-uchu",
+    name: "富田宇宙 with 高辻なつみ",
+    nameKana: "とみた うちゅう / たかつじ なつみ",
+    role: "ブラインドダンス",
+    profile:
+      "東京2020、パリ2024のパラリンピック2大会で計5つのメダルを獲得した競泳選手。視覚障がい者による社交ダンス競技「ブラインドダンス」でも無敗のアジアチャンピオンであり、障がいの有無を超えたショーダンスを通じて、「誰もが自分らしくいていいんだ」というメッセージを届ける活動を行っている。日本テレビ「24時間テレビ」ではタレントの佐藤栞里とペアを組んで芸能人社交ダンス部に参加。NHK紅白歌合戦では松平健のバックダンサーを務めるなど、メディア出演も多数。\n\n高辻なつみ（パフォーマンスパートナー）\n幼少期よりクラシックバレエ、ジャズダンス、ヒップホップなどを経て、21歳で社交ダンスに出会う。海外遠征を重ね、現在もプロラテン現役選手として奮闘中。",
+    thumbnail: "/images/performers/uchutomita.jpg",
+    thumbnailPosition: "top",
+    photo: "/images/performers/uchutomita.jpg",
+    sns: [{ type: "website", url: "https://uchutomita.com/" }],
   },
   {
     id: "nancho-usagi",
@@ -115,9 +98,10 @@ export const performers: Performer[] = [
     nameKana: "なんちょう うさぎ",
     role: "手話パフォーマンス",
     profile:
-      "SNS総フォロワー約80万人。女性の聴覚障がい当事者として国内トップクラスの影響力を持つインフルエンサー。1歳から補聴器と読唇術で生活し、手話も習得。情報アクセシビリティや共生社会の実現を目指し、日常の発信に加えて、企業・自治体との協働や講演活動にも取り組んでいる。著書に『音のない世界でコミュ力を磨く』（KADOKAWA）。",
-    thumbnail: "/images/performers/nanchousagi.png",
-    photo: "/images/performers/nanchousagi.png",
+      "生まれつき耳が聞こえず、1歳から補聴器を使用。読唇術や手話も身につけた。SNSで日常を発信し、多くの共感を集めている。情報アクセシビリティや共生社会の実現を目指して、企業・自治体との協働や講演活動にも取り組む。著書に『音のない世界でコミュ力を磨く』（KADOKAWA）。本公演では、音楽を「目で感じる」手話パフォーマンスで、聞こえる人と聞こえない人が同じステージを分かち合う瞬間を届ける。",
+    thumbnail: "/images/performers/nanchousagi.jpg",
+    thumbnailPosition: "top",
+    photo: "/images/performers/nanchousagi.jpg",
     sns: [
       { type: "website", url: "https://www.u-8.tokyo/talent/usagi-nancyo/" },
       { type: "youtube", url: "https://www.youtube.com/channel/UCcChCSqbhRgB0GA8fcd3dFQ" },
@@ -127,35 +111,18 @@ export const performers: Performer[] = [
     ],
   },
   {
-    id: "hidano-shuichi",
-    name: "ヒダノ修一",
-    nameKana: "ひだの しゅういち",
-    role: "太鼓ドラマー",
+    id: "yamadera-koichi",
+    name: "山寺宏一",
+    nameKana: "やまでら こういち",
+    role: "ボーカル",
     profile:
-      "Stevie Wonder、Sheila.E、Herbie Hancock他、世界最高峰アーティストや、嵐、ももクロらと共演。世界41ヶ国をツアーし21世紀の太鼓界をリードする。FIFAサッカーW杯は、世界初の3大会の公式閉会式で演奏。2016年「パラリンピックフェスティバル」に大黒摩季、Marty Friedmanらとゲスト出演。国立音楽大学講師。",
-    thumbnail: "/images/performers/shuichihidano.png",
-    photo: "/images/performers/shuichihidano.png",
+      "声優として幅広く活躍。アニメ、洋画吹替、ドラマ、舞台など多彩な分野で第一線を走り続け、「七色の声を持つ男」と称される。主な出演作に『新世紀エヴァンゲリオン』加持リョウジ役、『それいけ！アンパンマン』チーズ役、「ルパン三世」シリーズ（銭形警部役）、『アラジン』ジーニー役など。洋画吹替えでは、エディ・マーフィーやジム・キャリー、ウィル・スミス、クリス・プラットなどを担当。俳優としても、NHK大河ドラマ「鎌倉殿の13人」やNHK連続テレビ小説「あんぱん」に出演するなど、豊かな表現力と圧倒的な演技力で世代を超えて支持されている。",
+    thumbnail: "/images/performers/koichiyamadera.jpg",
+    thumbnailPosition: "top",
+    thumbnailSuffix: "スペシャルゲスト",
+    photo: "/images/performers/koichiyamadera.jpg",
     sns: [
-      { type: "website", url: "http://www.hidashu.com/" },
-      { type: "facebook", url: "https://www.facebook.com/HidanoXtaikomasters" },
-      { type: "website", url: "https://ameblo.jp/hidashu-cream/" },
-      { type: "youtube", url: "https://www.youtube.com/channel/UClLTJ98xlSk2JnsjiaRAOVQ" },
-    ],
-  },
-  {
-    id: "miura-tsuyoshi",
-    name: "三浦剛",
-    nameKana: "みうら つよし",
-    role: "手話パフォーマンス",
-    profile:
-      "俳優。同じく俳優で聴覚障がい者の忍足亜希子と共演、その後結婚したことをきっかけに手話を習得。忍足との経験が映画「僕が君の耳になる」のモデルとなるなど、ろう者への理解につながる活動を推進している。",
-    thumbnail: "/images/performers/tsuyoshimiura.png",
-    photo: "/images/performers/tsuyoshimiura.png",
-    sns: [
-      { type: "website", url: "https://www.cubeinc.co.jp/archives/artist/miuratsuyoshi" },
-      { type: "tiktok", url: "https://www.tiktok.com/@tsuyoshi18sign" },
-      { type: "x", url: "https://x.com/tsuyoshi18" },
-      { type: "instagram", url: "https://www.instagram.com/tsuyoshi.miura.39/" },
+      { type: "website", url: "https://across-ent.com/voice_actor/detail.html?id=101" },
     ],
   },
   {
@@ -164,9 +131,9 @@ export const performers: Performer[] = [
     nameKana: "わたなべ ちひろ",
     role: "ピアノ・ボーカル",
     profile:
-      "視覚に障がいを持ちながら、2歳で鍵盤に触れ、4歳から本格的にピアノを始める。12歳で本格的音楽活動を開始。さらに2021年には、東京パラリンピック閉会式にも出演。LIVE INCLUSIVE 2025では圧巻のパフォーマンスを見せ、今回も満を持しての再登場となる。",
-    thumbnail: "/images/performers/chihirowatanabe.png",
-    photo: "/images/performers/chihirowatanabe.png",
+      "2004年生まれ。2013年「ヘレンケラー記念音楽コンクール」ピアノ低学年の部1位を受賞。2016年国際フォーラムでジョンレノンのImagineを弾き語りした事がきっかけで音楽活動が始まる。2017年ニューヨークのアポロシアターアマチュアナイトに出場。2018年NHKドキュメンタリー番組『イマジンそこに「境界」はない』が放送される。14歳、渋谷eggmanにてワンマンライブ。2021年東京2020パラリンピック閉会式に出演。本公演には2025から参加し、毎回圧巻のパフォーマンスを演じている。",
+    thumbnail: "/images/performers/chihirowatanabe.jpg",
+    photo: "/images/performers/chihirowatanabe.jpg",
     sns: [
       { type: "website", url: "https://chihirowofficial.wixsite.com/allsmiles" },
       { type: "youtube", url: "https://www.youtube.com/channel/UCdaZGZnt4TX_7OpPBR4WLJg" },
@@ -174,3 +141,13 @@ export const performers: Performer[] = [
     ],
   },
 ];
+
+export const bandMembers: { name: string; part: string }[] = [
+  { name: "進藤克己", part: "音楽監督・キーボード" },
+  { name: "細川圭一", part: "ギター" },
+  { name: "大和田ハルヲ", part: "ベース" },
+  { name: "坪根剛介", part: "ドラムス" },
+  { name: "帆足彩", part: "ヴァイオリン" },
+];
+
+export const mc = "MITSUMI";
