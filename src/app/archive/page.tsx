@@ -21,6 +21,7 @@ const archives: ArchiveItem[] = [
     title: "逗子ライブインクルーシブ 2026",
     description:
       "出演（あいうえお順）\n麻生かほ里・伊東えり・小此木麻里・田川ヒロアキ・宅間善之・デビッド・マシューズ・戸田恵子（スペシャルゲスト）・難聴うさぎ・ヒダノ修一・三浦剛・わたなべちひろ",
+    thumbnail: "/images/2026.jpg",
     articleUrl: "https://www.bunka-plazahall.com/about/25359/",
   },
   {
@@ -28,7 +29,7 @@ const archives: ArchiveItem[] = [
     title: "逗子ライブインクルーシブ 2025",
     description:
       "出演（あいうえお順）\n麻生かほ里・石井一孝・小松亮太・式町水晶・松本晋・三浦剛・山下純一・わたなべちひろ",
-    thumbnail: "/images/hero.jpg",
+    thumbnail: "/images/2025.jpg",
     articleUrl: "https://shonanjin.com/news/live-inclusive-2025/",
   },
   {
