@@ -24,7 +24,7 @@ export function Footer() {
                 神奈川県/逗子市教育委員会/逗子市社会福祉協議会
                 <br />
                 <span className="text-white/80 invisible">後援：</span>
-                鎌倉市/横須賀市/藤沢市/葉山町
+                鎌倉市/横須賀市/藤沢市/葉山町/逗子市商工会
               </p>
               <Image
                 src="/images/fmy_logo.svg"
@@ -39,7 +39,7 @@ export function Footer() {
               </p>
               <p>
                 <span className="text-white/80">協力：</span>
-                湘南ミュージックハイスクール
+                新堀ギター音楽院
               </p>
             </div>
             <Image
